@@ -1,7 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz" tvg-shift=-1
 
-# === TV Abierta ===
-
 #EXTINF:-1 tvg-id="XHDFTDT" tvg-name="Azteca Uno" group-title="TV Abierta",Azteca Uno
 http://200.76.0.25:8000/play/a08a/index.m3u8
 
