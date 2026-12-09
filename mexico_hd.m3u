@@ -1,48 +1,48 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml"
 
-#EXTINF:-1 tvg-id="XHDFTDT" tvg-name="Azteca Uno" group-title="TV Abierta",Azteca Uno
+#EXTINF:-1 tvg-id="XHDFTDT" tvg-name="Azteca Uno" group-title="TV HD",Azteca Uno
 http://200.76.0.25:8000/play/a08a/index.m3u8
 
-#EXTINF:-1 tvg-id="XEWTDT" tvg-name="Las Estrellas" group-title="TV Abierta",Las Estrellas
+#EXTINF:-1 tvg-id="XEWTDT" tvg-name="Las Estrellas" group-title="TV HD",Las Estrellas
 http://38.49.138.194:8000/play/a0cb/index.m3u8
 
-#EXTINF:-1 tvg-id="Imagen TV HD" tvg-name="Imagen TV" group-title="TV Abierta",Imagen Televisión
+#EXTINF:-1 tvg-id="Imagen TV HD" tvg-name="Imagen TV" group-title="TV HD",Imagen Televisión
 http://187.245.231.226:8000/play/a0uw/index.m3u8
 
-#EXTINF:-1 tvg-id="XHTV" tvg-name="N+ Foro" group-title="TV Abierta",N+ Foro
+#EXTINF:-1 tvg-id="XHTV" tvg-name="N+ Foro" group-title="TV HD",N+ Foro
 http://38.49.138.194:8000/play/a0cd/index.m3u8
 
-#EXTINF:-1 tvg-id="XHGC" tvg-name="Canal 5" group-title="TV Abierta",Canal 5
+#EXTINF:-1 tvg-id="XHGC" tvg-name="Canal 5" group-title="TV HD",Canal 5
 http://38.49.138.194:8000/play/a0ce/index.m3u8
 
-#EXTINF:-1 tvg-id="MULTIMEDIOS TV HD" tvg-name="Canal 6" group-title="TV Abierta",Canal 6
+#EXTINF:-1 tvg-id="MULTIMEDIOS TV HD" tvg-name="Canal 6" group-title="TV HD",Canal 6
 https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
 
-#EXTINF:-1 tvg-id="XHIMT" tvg-name="Azteca 7" group-title="TV Abierta",Azteca 7
+#EXTINF:-1 tvg-id="XHIMT" tvg-name="Azteca 7" group-title="TV HD",Azteca 7
 http://38.49.138.194:8000/play/a0hi/index.m3u8
 
-#EXTINF:-1 tvg-id="XEQ" tvg-name="Canal Nueve" group-title="TV Abierta",NU9VE
+#EXTINF:-1 tvg-id="XEQ" tvg-name="Canal Nueve" group-title="TV HD",NU9VE
 http://38.49.138.194:8000/play/a0cf/index.m3u8
 
-#EXTINF:-1 tvg-id="XEIPN" tvg-name="Canal Once" group-title="TV Abierta",Canal Once
+#EXTINF:-1 tvg-id="XEIPN" tvg-name="Canal Once" group-title="TV HD",Canal Once
 http://38.59.135.250:8001/play/a0l2/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal 14" tvg-name="Canal 14" group-title="TV Abierta",Canal Catorce
+#EXTINF:-1 tvg-id="Canal 14" tvg-name="Canal 14" group-title="TV HD",Canal Catorce
 http://38.59.135.250:8001/play/a0l3/index.m3u8
 
-#EXTINF:-1 tvg-id="TV UNAM" tvg-name="TV UNAM" group-title="TV Abierta",TV UNAM
+#EXTINF:-1 tvg-id="TV UNAM" tvg-name="TV UNAM" group-title="TV HD",TV UNAM
 https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w1747392996_DVR.m3u8
 
-#EXTINF:-1 tvg-id="XEIMTTDT" tvg-name="Canal 22" group-title="TV Abierta",Canal 22
+#EXTINF:-1 tvg-id="XEIMTTDT" tvg-name="Canal 22" group-title="TV HD",Canal 22
 http://38.59.135.250:8001/play/a0l4/index.m3u8
 
-#EXTINF:-1 tvg-id="XHTVM" tvg-name="adn Noticias" group-title="TV Abierta",adn Noticias
+#EXTINF:-1 tvg-id="XHTVM" tvg-name="adn Noticias" group-title="TV HD",adn Noticias
 http://38.49.138.194:8000/play/a0hj/index.m3u8
 
-#EXTINF:-1 tvg-id="Milenio TV HD" tvg-name="Milenio TV" group-title="TV Abierta",Milenio Televisión
+#EXTINF:-1 tvg-id="Milenio TV HD" tvg-name="Milenio TV" group-title="TV HD",Milenio Televisión
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8?uid=2i2bzPvKsEJ65OkOU6MbUwS0nQjEAxB7&sid=HN5SEWatl6lcA0kVSszqu3mpk35ney4P&pid=7RwOzwLBfqdEpmIE5PoQHI6Y6Sq2nmni&an=screen&at=web-app&av=v5.2.201&ref=https%3A%2F%2Fwww.multimedios.com%2F&res=300x150&without_cookies=false&dnt=true.m3u8
 
-#EXTINF:-1 tvg-id="Canal del Congreso" tvg-name="Canal del Congreso" group-title="TV Abierta",Canal del Congreso
+#EXTINF:-1 tvg-id="Canal del Congreso" tvg-name="Canal del Congreso" group-title="TV HD",Canal del Congreso
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 
 #EXTINF:-1 tvg-id="Star Channel" tvg-name="Star Channel" group-title="Entretenimiento",Star Channel
