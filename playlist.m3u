@@ -1,33 +1,33 @@
 #EXTM3U x-tvg-url="https://gitflic.ru/project/lada210/nvtv/blob/raw?file=guide.xml"
-#EXTINF:-1 tvg-id="I101.120791.gracenote.com" tvg-name="Azteca Uno" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/120791/s116153_ll_h15_ab.png",Azteca Uno
+#EXTINF:-1 tvg-id="I101.120791.gracenote.com" tvg-name="Azteca Uno" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/120791/s116153_ll_h15_ab.png",Azteca Uno
 http://200.76.0.25:8000/play/a08a/index.m3u8
-#EXTINF:-1 tvg-id="I102.16461.gracenote.com" tvg-name="Las Estrellas" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16461/s116151_ll_h15_ac.png",Las Estrellas
+#EXTINF:-1 tvg-id="I102.16461.gracenote.com" tvg-name="Las Estrellas" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16461/s116151_ll_h15_ac.png",Las Estrellas
 http://38.49.138.194:8000/play/a0cb/index.m3u8
-#EXTINF:-1 tvg-id="I3.107888.gracenote.com" tvg-name="Imagen TV" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/107888/s101096_ll_h15_aa.png",Imagen Televisión
+#EXTINF:-1 tvg-id="I3.107888.gracenote.com" tvg-name="Imagen TV" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/107888/s101096_ll_h15_aa.png",Imagen Televisión
 http://187.245.231.226:8000/play/a0uw/index.m3u8
-#EXTINF:-1 tvg-id="I104.16462.gracenote.com" tvg-name="N+ Foro" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16462/s66635_ll_h15_ac.png",N+ Foro
+#EXTINF:-1 tvg-id="I104.16462.gracenote.com" tvg-name="N+ Foro" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16462/s66635_ll_h15_ac.png",N+ Foro
 http://38.49.138.194:8000/play/a0cd/index.m3u8
-#EXTINF:-1 tvg-id="I105.16463.gracenote.com" tvg-name="Canal 5" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16463/s116152_ll_h15_aa.png",Canal 5
+#EXTINF:-1 tvg-id="I105.16463.gracenote.com" tvg-name="Canal 5" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16463/s116152_ll_h15_aa.png",Canal 5
 http://38.49.138.194:8000/play/a0ce/index.m3u8
-#EXTINF:-1 tvg-id="I6.120638.gracenote.com" tvg-name="Canal 6" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/120638/s91505_ll_h15_ab.png",Canal 6
+#EXTINF:-1 tvg-id="I6.120638.gracenote.com" tvg-name="Canal 6" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/120638/s91505_ll_h15_ab.png",Canal 6
 https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
-#EXTINF:-1 tvg-id="I107.16464.gracenote.com" tvg-name="Azteca 7" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16464/s116154_ll_h15_ac.png",Azteca 7
+#EXTINF:-1 tvg-id="I107.16464.gracenote.com" tvg-name="Azteca 7" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16464/s116154_ll_h15_ac.png",Azteca 7
 http://38.49.138.194:8000/play/a0hi/index.m3u8
-#EXTINF:-1 tvg-id="I109.16466.gracenote.com" tvg-name="Canal Nueve" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16466/s116171_ll_h15_aa.png",NU9VE
+#EXTINF:-1 tvg-id="I109.16466.gracenote.com" tvg-name="Canal Nueve" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16466/s116171_ll_h15_aa.png",NU9VE
 http://38.49.138.194:8000/play/a0cf/index.m3u8
 #EXTINF:-1 tvg-name="Canal Once" group-title="TV Abierta",Canal Once
 http://38.59.135.250:8001/play/a0l2/index.m3u8
-#EXTINF:-1 tvg-id="I14.92395.gracenote.com" tvg-name="Canal 14" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/92395/GNLZZGG0023XQ01.png",Canal Catorce
+#EXTINF:-1 tvg-id="I14.92395.gracenote.com" tvg-name="Canal 14" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/92395/GNLZZGG0023XQ01.png",Canal Catorce
 http://38.59.135.250:8001/play/a0l3/index.m3u8
-#EXTINF:-1 tvg-id="I20.48293.gracenote.com" tvg-name="TV UNAM" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/48293/s116169_ll_h15_aa.png",TV UNAM
+#EXTINF:-1 tvg-id="I20.48293.gracenote.com" tvg-name="TV UNAM" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/48293/s116169_ll_h15_aa.png",TV UNAM
 https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w1747392996_DVR.m3u8
-#EXTINF:-1 tvg-id="I22.87595.gracenote.com" tvg-name="Canal 22" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/87595/s116168_ll_h15_aa.png",Canal 22
+#EXTINF:-1 tvg-id="I22.87595.gracenote.com" tvg-name="Canal 22" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/87595/s116168_ll_h15_aa.png",Canal 22
 http://38.59.135.250:8001/play/a0l4/index.m3u8
-#EXTINF:-1 tvg-id="I140.15384.gracenote.com" tvg-name="adn Noticias" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/15384/GNLZZGG002BFC89.png",adn Noticias
+#EXTINF:-1 tvg-id="I140.15384.gracenote.com" tvg-name="adn Noticias" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/15384/GNLZZGG002BFC89.png",adn Noticias
 http://38.49.138.194:8000/play/a0hj/index.m3u8
-#EXTINF:-1 tvg-id="I49.65714.gracenote.com" tvg-name="Milenio TV" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/65714/s61719_ll_h15_ab.png",Milenio Televisión
+#EXTINF:-1 tvg-id="I49.65714.gracenote.com" tvg-name="Milenio TV" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/65714/s61719_ll_h15_ab.png",Milenio Televisión
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8?uid=2i2bzPvKsEJ65OkOU6MbUwS0nQjEAxB7&sid=HN5SEWatl6lcA0kVSszqu3mpk35ney4P&pid=7RwOzwLBfqdEpmIE5PoQHI6Y6Sq2nmni&an=screen&at=web-app&av=v5.2.201&ref=https%3A%2F%2Fwww.multimedios.com%2F&res=300x150&without_cookies=false&dnt=true.m3u8
-#EXTINF:-1 tvg-id="I191.20548.gracenote.com" tvg-name="Canal del Congreso" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/20548/s20548_ll_h15_aa.png",Canal del Congreso
+#EXTINF:-1 tvg-id="I191.20548.gracenote.com" tvg-name="Canal del Congreso" group-title="TV HD" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/20548/s20548_ll_h15_aa.png",Canal del Congreso
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 #EXTINF:-1 tvg-id="I209.15688.gracenote.com" tvg-name="Star Channel" group-title="Entretenimiento" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/15688/s75423_ll_h15_ac.png",Star Channel
 http://187.245.231.226:8000/play/a0oa/index.m3u8
