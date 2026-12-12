@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url=""
+#EXTM3U x-tvg-url="https://gitflic.ru/project/lada210/nvtv/blob/raw?file=guide.xml"
 #EXTINF:-1 tvg-id="I101.120791.gracenote.com" tvg-name="Azteca Uno" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/120791/s116153_ll_h15_ab.png",Azteca Uno
 http://200.76.0.25:8000/play/a08a/index.m3u8
 #EXTINF:-1 tvg-id="I102.16461.gracenote.com" tvg-name="Las Estrellas" group-title="TV Abierta" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/16461/s116151_ll_h15_ac.png",Las Estrellas
