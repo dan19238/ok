@@ -74,7 +74,7 @@ http://38.49.138.194:8000/play/a0bv/index.m3u8
 #EXTINF:-1 tvg-name="TUDN USA" group-title="Deportes",TUDN USA
 http://168.228.44.241:9997/play/a09f/index.m3u8
 #EXTINF:-1 tvg-id="I896.110964.gracenote.com" tvg-name="ESPN" group-title="Deportes" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/110964/s17725_ll_h15_ac.png",ESPN
-http://187.245.231.226:8000/play/a0o6/index.m3u8
+http://190.61.101.11:7050/play/a09k/index.m3u8
 #EXTINF:-1 tvg-id="I895.67765.gracenote.com" tvg-name="ESPN 2" group-title="Deportes" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/67765/s67765_ll_h15_aa.png",ESPN 2
 http://187.245.231.226:8000/play/a0o7/index.m3u8
 #EXTINF:-1 tvg-id="I510.79042.gracenote.com" tvg-name="ESPN 3" group-title="Deportes" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/79042/s73833_ll_h15_aa.png",ESPN 3
